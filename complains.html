@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthPlus Pharmacy - Complain</title>
+    <link rel="stylesheet" href="pharmacy.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>HealthPlus</h1>
+            <span>Pharmacy</span>
+        </div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="about.html">About</a>
+            <a href="contacts.html">Contact</a>
+            <a href="complains.html" class="active">Complain</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="page-title">Register a Complaint</h2>
+        <div class="form-box">
+            <p style="margin-bottom: 20px; color: #555;">We take customer safety and service quality seriously. Please share your concern below and our management team will resolve it promptly.</p>
+            <p style="margin-bottom: 20px; color: #555;">To help us investigate, include the order date, receipt number if available, medicine or product name, and a clear description of the issue. Avoid sharing unnecessary personal or medical information.</p>
+
+            <form action="#" method="post" onsubmit="alert('Your complaint has been submitted. Our team will contact you within 24 hours.'); return false;">
+                <div class="form-group">
+                    <label for="cname">Your Name</label>
+                    <input type="text" id="cname" name="cname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cphone">Contact Number</label>
+                    <input type="tel" id="cphone" name="cphone" placeholder="03XX-XXXXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="receipt">Order / Receipt Number (Optional)</label>
+                    <input type="text" id="receipt" name="receipt" placeholder="e.g. HP-1042">
+                </div>
+
+                <div class="form-group">
+                    <label for="issue">Complaint Category</label>
+                    <select id="issue" name="issue" required>
+                        <option value="">-- Select an Issue --</option>
+                        <option value="wrong-medicine">Wrong Medicine Delivered</option>
+                        <option value="damaged">Damaged / Expired Packaging</option>
+                        <option value="late-delivery">Late Delivery</option>
+                        <option value="staff">Staff Behavior / Billing Issue</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="details">Complaint Details</label>
+                    <textarea id="details" name="details" rows="4" placeholder="Please describe what happened..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; background-color: #d9534f;">Submit Complaint</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HealthPlus Pharmacy. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
